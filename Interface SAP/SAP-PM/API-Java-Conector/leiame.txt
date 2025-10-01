@@ -1,0 +1,22 @@
+Rodrigo Wilson Jabour/BRA/Petrobras 
+TIC/ADS-TI/SILEMP
+11/11/2009 14:29
+
+Para usar Java com SAP, recomendo a utilização do JCO ( Java Sap Connector ).
+
+Exemplos:
+http://help.sap.com/saphelp_nw04/Helpdata/EN/35/42e13d82fcfb34e10000000a114084/content.htm
+
+Anexos:
+
+
+Rodrigo Wilson Jabour
+Analista de Sistemas		
+		PETROBRAS - TIC/ADS-TI/SILEMP Soluções Integradas, Logística de Apoio a Operações e Empreendimentos
+Rua General Canabarro 500 - 4º andar – Maracanã 
+CEP 20271-900 – Rio de Janeiro – RJ - Brasil 
+Rota: 81-63221 
+Telefone: (21) 3876-3221 
+Celular: (21) 9424-3414 
+Email : rwjabour@petrobras.com.br 
+

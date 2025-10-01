@@ -1,0 +1,236 @@
+Z73Y – Portal SPT – Sistema de Permissão de Trabalho
+
+Informações Gerais da Aplicação
+________________________________________
+Código:  Z73Y
+Sigla:  SPT
+Nome: Sistema de Permissão de Trabalho
+Mesa para chamados:  N4-CSD2-D3-SMS
+Mesa de infra: N3-INFRA-APLICACOES
+Criticidade: Crítica 
+Auditada pela SOX:  Não
+ServiceNow: https://petrobras.service-now.com/
+Versionamento (repositório):  GIT - https://github.com/petrobrasbr/z73y-portal_spt
+Deploy: https://deploy.petrobras.com.br/job/TIC-CORP/job/z73y-spt/
+
+Ambientes
+________________________________________
+Desenvolvimento 
+URL da aplicação:  https://portal-spt2d.petrobras.com.br
+Console: http://npaa1842:40600/console
+Log da aplicação: https://webdav.petrobras.com.br/DevInt406-dinamico/
+                              https://webdav.petrobras.com.br/DevInt406-estatico
+BANCO: ORACLE
+HOST: bdaplabd.petrobras.com.br
+SERVICE:  sptd.petrobras.com.br
+TNS: SPTD.PETROBRAS.COM.BR=(DESCRIPTION=(ADDRESS=(PROTOCOL=TCP)
+(HOST=bdaplabd.petrobras.com.br)(PORT=1521))
+(CONNECT_DATA=(SERVICE_NAME=SPTD.PETROBRAS.COM.BR)))
+PORTA:1521
+Usuário APP: SZ73Y_SIS
+Senha: * Para disponibilizar senha procurar líder técnica
+Usuário Owner: SZ73Y
+Senha: * Para disponibilizar senha procurar líder técnica
+
+
+
+Teste 
+URL da aplicação: https://portal-spt2t.petrobras.com.br
+Console: http://npaa1843:30600/console
+Log da aplicação: https://webdav.petrobras.com.br/TstInt306-dinamico/
+                             https://webdav.petrobras.com.br/TstInt306-estatico/
+BANCO: ORACLE
+HOST: bdaplabt.petrobras.com.br
+SERVICE: aplabt.petrobras.com.br
+TNS: SPTT.PETROBRAS.COM.BR=(DESCRIPTION= (ADDRESS=(PROTOCOL=TCP)(HOST=NPAA2617)(PORT=1521))
+(CONNECT_DATA=(SERVICE_NAME=SPTT.PETROBRAS.COM.BR)))
+PORTA:1521
+Usuário APP:SZ73Y_SIS
+Senha: * Para disponibilizar senha procurar líder técnica
+Usuário Owner:SZ73Y
+Senha: * Para disponibilizar senha procurar líder técnica 
+
+Homologação 
+URL da aplicação: https://portalspth.petrobras.com.br
+Console: *
+Log da Aplicação: https://webdav.petrobras.com.br/HmlInt209_WLSv103
+
+BANCO: ORACLE
+HOST: bdaplabh.petrobras.com.br
+SERVICE: aplabh.petrobras.com.br
+TNS: SPTH.PETROBRAS.COM.BR=(DESCRIPTION= (ADDRESS=(PROTOCOL=TCP)(HOST=NPAA2648)(PORT=1521))
+(CONNECT_DATA=(SERVICE_NAME=SPTH.PETROBRAS.COM.BR)))
+PORTA: 1521
+Usuário APP: SZ73Y_SIS
+Senha: *
+Usuário Owner:SZ73Y
+Senha: *
+
+Produção 
+URL da aplicação: http://portalspt.petrobras.com.br/
+Console: *
+Log da Aplicação: https://webdav.petrobras.com.br/PrdInt124_WLSv103-applogs/
+                               https://webdav.petrobras.com.br/PrdInt124_WLSv103-wlslogs/
+BANCO: ORACLE
+HOST: bdaplabp.petrobras.com.br
+SERVICE:  aplabp.petrobras.com.br
+TNS: SPTP.PETROBRAS.COM.BR= (DESCRIPTION= (ADDRESS=(PROTOCOL=TCP)(HOST=vipaplabp.petrobras.biz)(PORT=1521))        (CONNECT_DATA=(SERVICE_NAME=SPTP.PETROBRAS.COM.BR)))
+PORTA: 1521
+Usuário APP: SZ73Y_SIS
+Senha: *
+Usuário Owner: SZ73Y
+Senha: *
+
+Treinamento
+
+URL da aplicação: https://portalspttr.petrobras.com.br
+Console: *
+Log da Aplicação: https://webdav.petrobras.com.br/TrtInt507-dinamico/applogs/portal_spt/
+                                 https://webdav.petrobras.com.br/TrtInt507-dinamico/wls/
+
+BANCO: ORACLE
+HOST: bdaplabh.petrobras.com.br
+SERVICE:  aplabh.petrobras.com.br
+TNS: SPTTR.PETROBRAS.COM.BR=(DESCRIPTION= (ADDRESS=(PROTOCOL=TCP)(HOST=NPAA2648)(PORT=1521))
+(CONNECT_DATA=(SERVICE_NAME=SPTTR.PETROBRAS.COM.BR)))
+PORTA: 1521
+Usuário APP: SZ73Y_TR_SIS
+Senha: * Para disponibilizar senha procurar líder técnica
+Usuário Owner: SZ73Y_TR
+Senha: *
+Controle de Acesso 
+________________________________________
+Código da aplicação no CA:  Z73Y
+Controle de Acesso v3: https://apl.ti.petrobras.com.br/controleacesso 
+Região: Tecnologia da Informação São Paulo e Santos
+Estrutura dos objetos: 
+
+Perfis: 
+Administrador Geral Auditoria
+Administrador Geral Módulo Visualização
+Administrador Geral de Negócio do Portal_SPT
+Administrador Geral do Módulo LIBRA
+Administrador Geral do módulo SPT
+Administrador Local Auditoria
+Administrador Local Módulo Visualização
+Administrador Local do Módulo LIBRA
+Administrador Local do módulo SPT
+Administrador de Sistema do Portal_SPT
+Auditor
+Consulta Genérica
+Controlador de Curso do SPT
+Elaborador de LIBRA
+Elaborador de PT
+Emitente de PT
+Mantenedor de Cadeados
+Revisor de LIBRA
+
+Como incluir um novo usuário ou conceder perfil? Dentro da aplicação
+Autenticação integrada? Não Login Seguro? Sim 
+Arquitetura
+________________________________________
+Linguagem de Programação / Plataforma (Web / Desktop / Metaframe):  Java Web
+Possui teste automatizado?  Sim
+Possui integração contínua? Sim
+Ferramenta para build?  Maven
+Faz deploy automático? Não
+
+ Banco de Dados
+________________________________________
+A base de dados possui:
+Views? Sim
+Function ou procedures? Sim
+Triggers? Sim
+Outros objetos? Não
+Qual o Banco de Dados e versão utilizado? Oracle
+Utiliza alguma base integrada? SISPAT
+ 
+Visão Geral
+________________________________________
+O que o sistema faz (objetivo)?
+
+O objetivo do PORTAL SPT é integrar a emissão de documentos necessários para o responsável de uma área ou equipamento permitir a execução de trabalho, seguindo as determinações da N-2162.  Possui interface com o SAP, de onde traz dados básicos de OM´s e suas operações e de Diagramas de Rede de projetos e suas operações para elaboração de Análises de Risco e de PT´s e PTT´s. Também tem interface com o SISPAT para obtenção de dados de contratados sem chave, e com tabelas corporativas para Estrutura Organizacional e colaboradores com chave. 
+
+O sistema de Permissão para Trabalho tem como principal objetivo, obedecer os procedimentos estabelecidos pela norma N-2162 para requisição, emissão, encerramento e cancelamento da Permissão para Trabalho - PT, visando a preservação da integridade das pessoas, dos equipamentos e do meio ambiente, bem como a continuidade operacional.
+
+O Sistema LIBRA tem como objetivo auxiliar a implantação de Programas de Controle de Fontes de Energia, através da criação da Matriz de Isolamento, detalhando a afixação de Elementos Mecânicos Adequados nos Dispositivos de Isolamento de Energia com o objetivo de impedir a energização acidental e partida de equipamentos e sistemas, ou vazamento de qualquer forma de energia armazenada que possa causar lesão pessoal ou dano ambiental.
+O módulo de Auditoria de Permissão para Trabalho tem por objetivo principal, controlar as auditorias realizadas para verificar o atendimento (cumprimento) à norma de Permissão para Trabalho N-2162.		
+
+Quem é o Responsável Técnico? Patrícia Nishimura Guerra – CWBJ e Michelle da Cruz Einert - F1FG
+Quem é o Parceiro de Negócio? Patrícia Nishimura Guerra – CWBJ Grau de conhecimento da agilidade? Entende do Negócio
+
+
+Interfaces e Rotinas
+
+Consulta de Jobs Control-M
+http://djob.petrobras.com.br
+Possui interface com algum sistema? Sim  Quais?  SAP
+http://bs.petrobras.com.br/sbresource?PROXY/OPEPBS/Services/ProxyServices/OperacoesPBS_1
+http://busxpp.petrobras.com.br/XISOAPAdapter/MessageServlet?senderParty=&senderService=srvPEP&receiverParty=&receiverService=&interface=osYPEPYGetList&interfaceNamespace=urn:petrobras-biz:ps:iErpPs
+http://busxpp.petrobras.com.br/XISOAPAdapter/MessageServlet?senderParty=&senderService=srvNetwork&receiverParty=&receiverService=&interface=osYNetworkYGetDetail&interfaceNamespace=urn:petrobras-biz:ps:iErpPs
+
+
+Fornece ou consome serviço? Sim Serviço disponibilizado pelo barramento corporativo (CCI)?  NãoRecebe ou envia carga de dados? Sim
+
+Lista dos jobs:
+PB_14-0022N05E - Carga ETL para o Portal SPT de informações BDFTP (Gerências e Empresas)
+PB_14-0086N15B - Procedimento que irá importar os equipamentos e locais de instalação do SAP da transpetro
+PB_14-0086N20B - Procedimento que irá importar as ordens de manutenção do SAP da Transpetro
+PB_14-0086N45B - Procedimento para envio de emails cadastrados através do sistema
+PB_14-0086N50B - Realiza a remoção de PTs no status abertas a mais de 6 meses
+PB_14-0086N55B - Procedimento que irá realizar a remoção de PTs no status rejeitadas a mais de 30 dias
+PB_26-0024N03B - Procedimento que irá realizar arquivamento dos dados das tabelas de análise de risco para as tabelas de histórico do sistema.
+PB_26-0024N07B - Procedimento que irá realizar arquivamento dos dados das tabelas de permissão de trabalho para histórico do sistema.
+PB_26-0024N13B - Procedimento que irá realizar o encerramento automático de permissão de trabalho emitidas no sistema.
+PB_26-0024N17B - Procedimento que irá realizar a notificação dos controladores de curso para usuário que apresentarem cursos de PTs vencidos ou a vencer.
+PB_26-0024N20B - Procedimento que irá sincronizar os dados da tabela contratado com os dados da tabela contratado SISPAT (carga ETL).
+PB_26-0024N25B - Procedimento que irá realizar a carga de equipamento e local de instalação nas tabelas do sistema a partir dos módulos do SAP.
+PB_26-0024N30B - Procedimento que irá realizar carga de ordem de manutenção na base a partir dos módulos do SAP.
+PB_26-0024N35B - Procedimento que irá processar o arquivo de Diagramas e Operações enviado pelo SAP PS e carregar o sistema SPT.
+PB_26-0024N40B - Procedimento que irá excluir automaticamente as PTs (Permissões de Trabalho) que deixaram de existir do mapa de Visualização
+PB_26-0024N45B - Procedimento que irá posicionar automaticamente no mapa de visualização as permissões de trabalho que foram criadas no sistema SPT.
+PB_26-0024N65B - Procedimento que altera o status da matriz de isolamento de Revisada para Enviada para Revisão de todas as matrizes que satisfazem a condição mencionada no parâmetro QTD_DIAS_ALTERACAO_STATUS_EM_REVISAO cadastrado no PORTAL_SPT
+
+Qual a periodicidade? Diariamente
+As cargas são compartilhadas ou exclusivas? Exclusivas
+Acessa ou envia dados ao SAP?  Sim
+Utiliza dados da base corporativa? Sim  De qual base?  SISPAT
+Possui rotina de envio de e-mail? Sim
+Possui acesso externo (extranet ou internet)? Não
+Chave de sistema:  Z73Y
+
+Documentação
+________________________________________
+Observações
+WebService SAP para consulta de PBS
+http://bs.petrobras.com.br/sbresource?PROXY/OPEPBS/Services/ProxyServices/OperacoesPBS_1
+WebService para carga de diagrama de rede do SAP
+http://busxpp.petrobras.com.br/XISOAPAdapter/MessageServlet?senderParty=&senderService=srvPEP&receiverParty=&receiverService=&interface=osYPEPYGetList&interfaceNamespace=urn:petrobras-biz:ps:iErpPs
+WebService para consulta de diagrama de rede no SAP
+http://busxpp.petrobras.com.br/XISOAPAdapter/MessageServlet?senderParty=&senderService=srvNetwork&receiverParty=&receiverService=&interface=osYNetworkYGetDetail&interfaceNamespace=urn:petrobras-biz:ps:iErpPs
+
+URLs dos WebServices do sistema
+http://portalspt.petrobras.com.br/spt/servicos/SPTMobilidadeWS.svc?wsd
+http://portalspt.petrobras.com.br/libra/servicos/LibraMobilidadeWS.svc?wsdl
+http://portalspt.petrobras.com.br/auditoriapt/servicos/AuditoriaMobilidadeWS.svc?wsdl
+http://portalspt.petrobras.com.br/libra/servicos/MatrizIsolamentoWebService.svc?wsdl
+http://portalspt.petrobras.com.br/spt/servicos/AnaliseRiscoWebService.svc?wsdl
+http://portalspt.petrobras.com.br/spt/ServiceSPT.svc?wsdl
+http://portalspt.petrobras.com.br/graficospt/ServiceGrafico.svc?wsdl
+http://portalspt.petrobras.com.br/libra/ServiceLibra.svc?wsdl
+http://portalspt.petrobras.com.br/portspt/ServicePortal.svc?wsdl
+http://portalspt.petrobras.com.br/auditoriapt/ServiceAuditoria.svc?wsdl
+
+
+________________________________________
+Este campo é de livre preenchimento. Aqui o responsável deverá escrever quaisquer outras informações que julgue úteis para apoiar a atividade de sustentação da aplicação.
+Procedimentos de atendimento:
+
+Procedimentos de atendimento a serem seguidos pelo N1 antes de enviar o chamado para a mesa N4:
+•	Procedimento de conhecimento - Reparar erro "Usuário sem acesso à essa funcionalidade" no Portal SPT
+•	Procedimento de conhecimento - KP - Atender Portal SPT - Sistema de Permissão para Trabalho
+
+•	Procedimento de conhecimento - Reparar erro "Não foram encontrados diagramas de rede..." no Portal SPT
+•	Procedimento de conhecimento - KP - Reparar erro "Especialidade não encontrada para a PBS da PT" no Portal SPT
+•	Procedimento de conhecimento - KP - Reparar erro "Ocorreu um erro não previsto no sistema...” no Portal SPT
+

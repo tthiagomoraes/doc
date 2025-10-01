@@ -1,0 +1,15 @@
+Para executar o teste:
+
+1 - configure os parametros desejados no arquivo "Ordem_Manutencao.asp" com o Notepad
+
+2 - publique o mesmo em um ambiente Windows Asp
+"http://s6020ws02/spttestes/TESTE_SAP_SPT"
+
+3 - rode o arquivo pelo Internet Explores
+"http://s6020ws02/spttestes/TESTE_SAP_SPT/Ordem_Manutencao.asp"
+
+4 - cole o resultado da tela em um arquivo TXT
+
+5 - abra o arquivo no Excel delimitado pelo caracter "|" e coloque todas as colunas como Texto
+
+6 - coloque os primeiros registros na aba ORDEM e os demais na aba OPERACOES e verifique o resultado
